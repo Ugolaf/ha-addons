@@ -1,0 +1,10 @@
+configuration:
+  mode:
+    name: Mode
+    description: "listen: normal operation. To link Blink: sign_in_start, then sign_in_finish."
+  receiver_url:
+    name: Receiver URL
+    description: Private URL shown by the Blink Live Events integration (Configure → View receiver URL).
+  callback_url:
+    name: Blink callback URL
+    description: URL of the page shown at the end of the Blink sign-in. Cleared automatically once used.

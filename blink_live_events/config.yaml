@@ -1,0 +1,20 @@
+name: Blink Live Events (récepteur)
+version: "0.2.0-1"
+slug: blink_live_events
+description: Reçoit en temps réel les mouvements des caméras Blink et les transmet à Home Assistant
+url: https://github.com/CoreyHayward/ha-blink-live-events
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: auto
+# Needed only to reset its own options once the one-shot Blink sign-in is done.
+hassio_api: true
+options:
+  mode: listen
+  receiver_url: ""
+  callback_url: ""
+schema:
+  mode: list(listen|sign_in_start|sign_in_finish)
+  receiver_url: str
+  callback_url: password?
